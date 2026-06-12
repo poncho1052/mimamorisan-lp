@@ -1,0 +1,13 @@
+# 内部資料(公開リポジトリに含めない)
+CLAUDE.md
+README.md
+LINE設計.md
+*.md
+.claude/
+memory/
+images/LINEリッチメニュー.png
+images/みまもりさんトンマナ.png
+
+# OS
+Thumbs.db
+desktop.ini
